@@ -1,26 +1,14 @@
-# NOVpets — Dog Travel, Grooming & Feeding Products for Wholesale & Private Label
+# NOVpets — Pet Products Sourcing Partner in China
 
-[NOVpets official website](https://novpets.com/)
+Shanghai-based B2B sourcing and supply for pet brands, importers, wholesalers and retailers. Focus: non-food, non-electric pet accessories, private label branding and packaging. Worldwide enquiries, with Australia, New Zealand and the UK as priority markets.
 
-NOVpets (NOV PETS) is a Shanghai-based B2B sourcing and supply partner across three categories: dog travel (car seat covers, boot and cargo liners), pet grooming (self-cleaning slicker brushes) and feeding & water (double bowls, gravity water dispensers). We work with Australian and New Zealand pet brands, importers, wholesalers and retailers planning their product ranges.
+Website: https://novpets.com/
 
-## Product sourcing
+## Publishing
+GitHub Pages publishes the repository root from main. Keep CNAME and existing product/guide URLs intact. No build is required.
 
-- [Wholesale dog car seat covers and hammock covers](https://novpets.com/dog-car-seat-covers.html)
-- [Wholesale dog boot and cargo liners](https://novpets.com/dog-boot-liners.html)
-- [Self-cleaning pet grooming brushes](https://novpets.com/pet-grooming-brushes.html)
-- [Pet bowls and gravity water dispensers](https://novpets.com/pet-bowls-water-dispensers.html)
-- [Wholesale supply and quote terms](https://novpets.com/wholesale.html)
+## Enquiries
+Existing FormSubmit endpoint and consent-based analytics are preserved. Both homepage and modal forms capture product references, destination, quantity, optional budget and branding. No real enquiry should be submitted as a test without authorisation. Image references can be sent through WhatsApp; the form accepts links, not file uploads.
 
-## Supplier information and buyer guides
-
-- [NOVpets supplier profile — Shanghai, China](https://novpets.com/novpets-supplier-profile.html)
-- [Sourcing dog travel products for Australia](https://novpets.com/sourcing-dog-travel-products-australia.html)
-- [Sourcing dog travel products for New Zealand](https://novpets.com/sourcing-dog-travel-products-new-zealand.html)
-- [Dog travel product buyer guide](https://novpets.com/buyer-guide.html)
-
-Ask about product options, samples, brand customisation and retail packaging through the quote form on the website. Model-specific MOQ, sample costs and delivery terms are confirmed with your quotation. Australian or New Zealand local stock is not claimed.
-
-## Website source
-
-This repository publishes the NOVpets website through GitHub Pages from the main branch and repository root. Concept images, illustrative figures and sample testimonials on the site are disclosed and are not verified supplier evidence. Buyer name and email are required in enquiries; the private receiving address is not exposed in the website interface.
+## Content
+Sourcing and private-label pages describe project-dependent scope, not guaranteed factory capacity, universal MOQs or lead times. Unverified statistics and sample testimonials have been removed from the homepage. Existing product photographs and travel imagery are retained.

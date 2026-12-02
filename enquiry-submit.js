@@ -5,7 +5,7 @@
     else root.NOVPetsEnquiries=api;
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
     'use strict';
-    const productNames={seat:'Dog Car Seat Covers',boot:'Dog Boot Liners',grooming:'Pet Grooming Brushes',feeding:'Pet Bowls & Water Dispensers'};
+    const productNames={seat:'Dog Car Seat Covers',boot:'Dog Boot Liners',grooming:'Pet Grooming Brushes',feeding:'Pet Bowls & Water Dispensers',sourcing:'Other Products / Sourcing'};
     // Browsers may autofill an off-screen spam trap despite autocomplete="off".
        // Ignore only browser-marked autofill; keep rejecting other populated traps.
        function readHoneypot(input){
@@ -23,6 +23,10 @@
                       name:clean(values.name)||'Not provided',email,
                       'Phone / WhatsApp':clean(values.phone)||'Not provided',
                       Products:products.join(', ')||'To discuss',
+                      'Destination country':clean(values.country)||'To discuss',
+                      'Estimated quantity':clean(values.quantity)||'To discuss',
+                      'Budget (USD)':clean(values.budget)||'Not provided',
+                      'Custom branding':clean(values.branding)||'Not sure',
                       'Range selection':clean(values.context)||'Not selected',
                       message:clean(values.message)||'Please share product and quotation options.',
                       'Page':clean(values.page),'Request ID':clean(values.requestId),

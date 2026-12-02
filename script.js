@@ -87,10 +87,10 @@ document.querySelectorAll('.quote-form').forEach(form=>{
            const context=form.querySelector('.quote-context');
            // Keep the same reference for a retry so repeated deliveries can be recognised.
                                                     if(form.dataset.state!=='error')form.dataset.requestId=window.crypto?.randomUUID?.()||`NOV-${Date.now()}-${Math.random().toString(36).slice(2,10)}`;
-           const {payload}=NOVPetsEnquiries.prepare({name:data.get('name'),email:data.get('email'),phone:data.get('phone'),products:data.getAll('product'),message:data.get('message'),context:!context.hidden?context.querySelector('span').textContent:'',page:location.href.split('#')[0],requestId:form.dataset.requestId,honey:NOVPetsEnquiries.readHoneypot?NOVPetsEnquiries.readHoneypot(form.querySelector('[name=_honey]')):data.get('_honey')});
+           const {payload}=NOVPetsEnquiries.prepare({name:data.get('name'),email:data.get('email'),phone:data.get('phone'),country:data.get('country'),quantity:data.get('quantity'),budget:data.get('budget'),branding:data.get('branding'),products:data.getAll('product'),message:data.get('message'),context:!context.hidden?context.querySelector('span').textContent:'',page:location.href.split('#')[0],requestId:form.dataset.requestId,honey:NOVPetsEnquiries.readHoneypot?NOVPetsEnquiries.readHoneypot(form.querySelector('[name=_honey]')):data.get('_honey')});
            form.dataset.state='sending';form.setAttribute('aria-busy','true');
            form.querySelector('.form-result').hidden=true;form.querySelector('.form-status').textContent='Sending your enquiry…';
-           const controls=[...form.querySelectorAll('input,textarea,button')].filter(el=>!el.disabled);
+           const controls=[...form.querySelectorAll('input,textarea,select,button')].filter(el=>!el.disabled);
            controls.forEach(el=>el.disabled=true);form.querySelector('.submit-quote').textContent='Sending…';
            const outcome=await NOVPetsEnquiries.send(endpoint,payload);
            controls.forEach(el=>el.disabled=false);form.setAttribute('aria-busy','false');
