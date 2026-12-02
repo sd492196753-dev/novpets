@@ -5,7 +5,7 @@
     else root.NOVPetsEnquiries=api;
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
     'use strict';
-    const productNames={seat:'Dog Car Seat Covers',boot:'Dog Boot Liners',grooming:'Pet Grooming Brushes',feeding:'Pet Bowls & Water Dispensers',sourcing:'Other Products / Sourcing'};
+    const productNames={seat:'Dog Car Seat Covers',boot:'Dog Boot Liners',grooming:'Pet Grooming Brushes',feeding:'Pet Bowls & Water Dispensers',sourcing:'Other Products / Sourcing',travel:'Dog Travel',walking:'Collars, Harnesses & Leads',toys:'Toys & Enrichment'};
     // Browsers may autofill an off-screen spam trap despite autocomplete="off".
        // Ignore only browser-marked autofill; keep rejecting other populated traps.
        function readHoneypot(input){

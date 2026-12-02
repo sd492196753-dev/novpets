@@ -6,7 +6,7 @@ menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
-window.matchMedia('(min-width:801px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
+window.matchMedia('(min-width:961px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
 const quoteDialog=document.querySelector('#quote-dialog');
 const modalForm=quoteDialog.querySelector('form');
 let enquiryConnectionWarmed=false;
@@ -24,10 +24,11 @@ function warmEnquiryConnection(){
 function invalidate(form){
     if(form.dataset.state==='sending')return;
     form.querySelector('.form-result').hidden=true;form.classList.remove('has-result');
-    form.dataset.state='idle';form.querySelector('.submit-quote').disabled=false;form.querySelector('.submit-quote').textContent='Get My Quote';
+    form.dataset.state='idle';form.querySelector('.submit-quote').disabled=false;form.querySelector('.submit-quote').textContent='Send My Sourcing Request';
     form.querySelector('.form-status').textContent='';
 }
 function openQuote(product='',context=''){
+    if(product==='seat'||product==='boot')product='travel';
     warmEnquiryConnection();
     closeMenu();
     if(modalForm.dataset.state==='sending'){
@@ -113,3 +114,9 @@ document.querySelectorAll('.quote-form').forEach(form=>{
     });
 });
 document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
+
+// Click and keyboard navigation for the two service/product menus.
+const navGroups=[...document.querySelectorAll('.nav-group')];
+navGroups.forEach(group=>group.addEventListener('toggle',()=>{if(group.open)navGroups.forEach(other=>{if(other!==group)other.open=false;});}));
+document.addEventListener('click',event=>{if(!event.target.closest('.nav-group'))navGroups.forEach(group=>group.open=false);});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')navGroups.forEach(group=>group.open=false);});
